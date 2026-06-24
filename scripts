@@ -1,0 +1,34 @@
+# Scripts Directory
+
+This directory contains helper scripts used during project implementation.
+
+Current Project Status:
+
+No automation scripts were required during the initial Helm learning phase.
+
+Future scripts may include:
+
+* Helm deployment automation
+* Helm upgrade automation
+* Helm rollback automation
+* Helm chart packaging
+* Helm lint validation
+* GitHub Actions deployment helpers
+
+Example future scripts:
+
+```text
+scripts/
+├── deploy.sh
+├── upgrade.sh
+├── rollback.sh
+├── package.sh
+└── validate.sh
+```
+
+Purpose:
+
+To standardize Helm operations and reduce manual execution effort.
+
+These scripts will become more useful when integrating Helm with GitHub Actions and ArgoCD in future projects.
+
